@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amazon Clone</title>
+    <!-- link cdnjs server for fontawesome website -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- link css file -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- display an icon in website -->
+    <!-- <i class="fa-regular fa-heart"></i> -->
+
+    <!-- Header of the webpage -->
+    <header>
+      <!-- Navbar Starts Now! -->
+      <div class="navbar">
+        <!-- first nav item, which is amazon logo -->
+        <div class="nav-logo border nav-items">
+          <!-- amazon logo here! -->
+          <!-- set amazon logo as a background image of div -->
+          <div class="logo"></div>
+        </div>
+        <!-- second nav item, which is delivery address -->
+        <div class="nav-address border nav-items">
+          <!-- delivery address 1st line here! -->
+          <!-- class value "add-first" means "address-first" -->
+          <p class="add-first">Deliver to</p>
+          <!-- delivery address 2nd line here! -->
+          <div class="address-icon">
+            <i class="fa-solid fa-location-dot"></i>
+            <p class="add-second">Pakistan</p>
+          </div>
+        </div>
+        <!-- third nav item, which is search bar -->
+        <div class="nav-search nav-items">
+          <!-- search bar contain 3 things: -->
+
+          <!-- first select some options by select tag -->
+          <select class="search-select" name="" id="">
+            <option value="">All</option>
+          </select>
+
+          <!-- give some input by input tag in search bar -->
+          <input class="search-input" type="text" placeholder="Search Amazon" />
+
+          <!-- at last search icon by div tag -->
+          <div class="search-icon">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+        </div>
+
+        <!-- fourth nav item, which is select language -->
+        <div class="nav-language nav-items border">
+          <!-- "select language" contain 2 things: -->
+          <!-- first is country flag of that language -->
+          <div class="language-flag">
+            <img class="flag" src="Images/american flag.png" alt="" />
+          </div>
+          <!-- second is country langauge using select tag -->
+          <div class="language-country">EN</div>
+        </div>
+
+        <!-- fifth nav item, which is Sign-in -->
+        <div class="nav-signin border nav-items">
+          <!-- 1st line -->
+          <p>
+            <span>Hello, sign in</span>
+          </p>
+          <!-- 2nd line -->
+          <p class="nav-second">Account & Lists</p>
+        </div>
+
+        <!-- sixth nav item, which is Return -->
+        <div class="nav-return border nav-items">
+          <!-- 1st line -->
+          <p>
+            <span>Returns</span>
+          </p>
+          <!-- 2nd line -->
+          <p class="nav-second">& Orders</p>
+        </div>
+
+        <!-- sixth nav item, which is cart -->
+        <div class="nav-cart border nav-items">
+          <i class="fa-solid fa-cart-shopping"></i>
+          Cart
+        </div>
+      </div>
+
+      <!-- Panel Starts Now! -->
+
+      <!-- there are 3 things in the panel: -->
+      <!-- menu icon -->
+      <!-- first div tag for menu icon and all text -->
+      <!-- second div tag for panel options -->
+
+      <!-- Main Panel div -->
+      <div class="panel">
+        <!-- first panel item which is "menu bar icon with text All" -->
+        <div class="panel-menu border">
+          <!-- menu icon -->
+          <i class="fa-solid fa-bars"></i>
+          All
+        </div>
+
+        <!-- Panel Options -->
+
+        <div class="panel-options">
+          <p class="panel-items border">Today's Deals</p>
+          <p class="panel-items border">Registry</p>
+          <p class="panel-items border">Prime Video</p>
+          <p class="panel-items border">Gift Cards</p>
+          <p class="panel-items border">Customer Service</p>
+          <p class="panel-items border">Sell</p>
+        </div>
+
+        <!-- Panel Deals -->
+
+        <div class="panel-deals border">Shop deals in Electronics</div>
+      </div>
+    </header>
+
+    <!-- Hero Section Starts! -->
+    <!-- the image is used as a background image of class "hero-section" -->
+    <div class="hero-section">
+      <!-- msg of hero section used in video, that is not display right now -->
+      <div class="hero-msg">
+        <p>
+          You are on amazon.com. You can also shop on Amazon Pakistan for
+          millions of products with fast local delivery.
+          <a href="">Click here to go amazon.pk</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Shopping Section Starts -->
+
+    <div class="shop-section">
+      <!-- .box2$*4 = starts from number 22 -->
+
+      <!-- create boxes by div tag -->
+
+      <!-- box 1 -->
+      <div class="box1 box">
+        <div class="box-content">
+          <h2>Clothes</h2>
+          <div
+            class="box-img"
+            style="background-image: url('Images/box1_image.jpg')"
+          ></div>
+          <p>See more</p>
+        </div>
+      </div>
+
+      <!-- box 2 -->
+      <div class="box2 box">
+        <div class="box-content">
+          <h2>Health & Personal Care</h2>
+          <div
+            class="box-img"
+            style="background-image: url('Images/box2_image.jpg')"
+          ></div>
+          <p>See more</p>
+        </div>
+      </div>
+
+      <!-- box 3 -->
+
+      <div class="box3 box">
+        <div class="box-content">
+          <h2>Furniture</h2>
+          <div
+            class="box-img"
+            style="background-image: url('Images/box3_image.jpg')"
+          ></div>
+          <p>See more</p>
+        </div>
+      </div>
+
+      <!-- box 4 -->
+
+      <div class="box4 box">
+        <div class="box-content">
+          <h2>Electronics</h2>
+          <div
+            class="box-img"
+            style="background-image: url('Images/box4_image.jpg')"
+          ></div>
+          <p>See more</p>
+        </div>
+      </div>
+
+      <!-- box 5 -->
+      <div class="box5 box">
+        <div class="box-content">
+          <h2>Beauty Picks</h2>
+          <div
+            class="box-img"
+            style="background-image: url('Images/box5_image.jpg')"
+          ></div>
+          <p>See more</p>
+        </div>
+      </div>
+
+      <!-- box 6 -->
+      <div class="box6 box">
+        <div class="box-content">
+          <h2>Electronics</h2>
+          <div
+            class="box-img"
+            style="background-image: url('Images/box4_image.jpg')"
+          ></div>
+          <p>See more</p>
+        </div>
+      </div>
+
+      <!-- box 7 -->
+
+      <div class="box7 box">
+        <div class="box-content">
+          <h2>New Arrival in Toys</h2>
+          <div
+            class="box-img"
+            style="background-image: url('Images/box7_image.jpg')"
+          ></div>
+          <p>See more</p>
+        </div>
+      </div>
+
+      <!-- box 8 -->
+
+      <div class="box8 box">
+        <div class="box-content">
+          <h2>Health & Personal Care</h2>
+          <div
+            class="box-img"
+            style="background-image: url('Images/box2_image.jpg')"
+          ></div>
+          <p>See more</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Starts Now! -->
+
+    <footer>
+      <!-- Footer Panel 1 (top) -->
+      <div class="foot-panel1">Back to top</div>
+
+      <!-- Footer Panel 2 (Lists) -->
+      <div class="foot-panel2">
+        <!-- 1st list -->
+        <ul>
+          <p>Get to Know Us</p>
+
+          <a href="">Careers</a>
+
+          <a href="">Blog</a>
+
+          <a href="">About Amazon</a>
+
+          <a href="">Investor Relations</a>
+
+          <a href="">Amazon Devices</a>
+
+          <a href="">Amazon Science</a>
+        </ul>
+
+        <!-- 2nd list -->
+
+        <ul>
+          <p>Make Money with Us</p>
+
+          <a href="">Sell products on Amazon</a>
+
+          <a href="">Sell on Amazon Business</a>
+
+          <a href="">Sell apps on Amazon</a>
+
+          <a href="">Become an Affiliate</a>
+
+          <a href="">Advertise your products</a>
+
+          <a href="">Self-Publish with us</a>
+          <a href="">Host an Amazon Hub</a>
+          <a href="">See More Make Money with Us</a>
+        </ul>
+
+        <!-- 3rd list -->
+
+        <ul>
+          <p>Amazon Payment Products</p>
+
+          <a href="">Amazon Business Card</a>
+
+          <a href="">Shop with Points</a>
+
+          <a href="">Reload Your Balance</a>
+
+          <a href="">Amazon Currency Converter</a>
+        </ul>
+
+        <!-- 4rth list -->
+
+        <ul>
+          <p>Let Us Help You</p>
+
+          <a href="">Amazon and COVID-19</a>
+
+          <a href="">Your Account</a>
+
+          <a href="">Your Orders</a>
+
+          <a href="">Shipping Rates & Policies</a>
+
+          <a href="">Returns & Replacements</a>
+
+          <a href="">Manage Your Content & Devices</a>
+
+          <a href="">Help</a>
+        </ul>
+      </div>
+
+      <!-- Footer Panel 3 -->
+
+      <div class="foot-panel3">
+        <div class="logo"></div>
+      </div>
+
+      <!-- footer panel 4 -->
+
+      <div class="foot-panel4">
+        <!-- panel 4 links -->
+        <div class="pages">
+          <a href="">Conditions of Use</a>
+          <a href="">Privacy Notice</a>
+          <a href="">Consumer Health Data Privacy Disclosure</a>
+          <a href="">Your Ads Privacy Choices</a>
+        </div>
+
+        <!-- panel 4 copyright -->
+
+        <div class="copyright">
+          © 1996-2025, Amazon.com, Inc. or its affiliates
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

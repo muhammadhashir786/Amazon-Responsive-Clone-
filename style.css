@@ -1,0 +1,431 @@
+/*  give some properties by using universal selector, to all the elements in the webpage */
+* {
+  margin: 0; /* set margin 0 to all the elements, because some elements have bydefault margins that can cause disturbance */
+  font-family: Arial;
+  border: border-box; /* use to keep the actual size of every element, when we give border or padding to any element, the actual size of an element will not increase, the content area will be decrease, but if we did not give this property and value and we give border and padding to the element, then the actual size of an element will increase that can cause disturbance. 
+  the size of border and padding will count under the height and width of an element if we use this property otherwise border and padding will count outside of the height and width of element */
+}
+
+* a {
+  text-decoration-line: none;
+  color: white;
+}
+
+/* style for navbar */
+.navbar {
+  height: 60px;
+  background-color: #0f1111;
+  color: white;
+
+  display: flex;
+  align-items: center; /* it "center" the items "vertically" from top to bottom */
+  justify-content: space-evenly; /* to create space evenly between all the boxes/items of navbar from left to right */
+}
+
+/* style for amazon logo */
+
+/* we define amazon logo using the CSS background-image property not using image tag */
+.logo {
+  background-image: url("Images/amazon_logo.png");
+
+  /* but the logo will not display in the website after just done the above step */
+  /* because we just set the background image in the div tag */
+  /* and the div tag will show in the website when we give any specific "height and width both" */
+  /* we give the "height" and "width" to both "div tags", the outer/parent div in which logo is present and also the current logo div tag */
+  /* the parent/outer div is present below the logo in CSS file */
+  /* so we give height and width to both div tags */
+  height: 50px;
+  width: 100%; /* means jitna width "outer/parent div" ka hai, utna hi width "logo div" ka hoga */
+
+  background-size: cover; /* after specifying height and width to both div tag, we need to define the CSS "background-size" property and set the value to "cover" to display the logo in the website, otherwise it will not display */
+}
+
+/* parent div tag of amazon logo */
+.nav-logo {
+  height: 50px;
+  width: 100px; /* means jitni bari screen hai usme se sirf 100px width class "nav-logo" ka hoga */
+}
+
+/* when we hover nav-items then a white border will appear */
+/* for this, give the class "border" to every nav-box/items */
+/* then use "border" property in "border" class and set the color value to "transparent" to define the "transparent border" around the "items of navbar" */
+.border {
+  border: 1px solid transparent;
+}
+
+/* then create the "hover border effect" */
+/* use the below selector and set the value "white" to define the "white border" around the "items of navbar" when we "hover" them */
+.border:hover {
+  border: 1px solid white;
+}
+
+/* style for box 2 */
+
+/* style for "deliver to" */
+.add-first {
+  color: #cccccc;
+  font-size: 0.85rem; /* add font-size in "rem" unit, because "rem" is root, and is responsive unit of CSS */
+  margin-left: 21px; /* it gives the automatically margin-left to below add-second div while I set the margin 0 to univresal selector */
+}
+
+/* style for "Pakistan" */
+.add-second {
+  font-size: 1rem;
+  /* margin-left: 3px; */ /* gives in video */
+}
+
+/* to display "location icon and Pakistan" in the same line, use "display flex" in the "parent div" of "location" and text "Pakistan" which is below the "address-icon" div tag */
+
+/* style for "location icon and Pakistan" */
+
+.address-icon {
+  display: flex;
+  align-items: center;
+}
+
+/* style fot box 3 */
+
+/* style for the search bar of navbar */
+.nav-search {
+  display: flex;
+  background-color: pink;
+  width: 660px;
+  height: 40px;
+  border-radius: 4px;
+
+  justify-content: space-evenly; /* to spread/create space equllay/evenly between all the elements inside the search bar div tags */
+}
+
+/* style for select tag (select options) of navbar */
+.search-select {
+  background-color: #f3f3f3;
+  width: 55px;
+  text-align: center;
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+  border: none; /* to rmove the default border of select tag */
+}
+
+/* style for input tag (search) of navbar */
+.search-input {
+  width: 500px;
+  width: 100%; /* we can also do this, jitna bhi bacha huwa area hoga vo sab width occupy krega, phir hamen sirf select or search icon ko width dene ki zrorat hogi */
+  font-size: 1rem;
+  border: none;
+
+  /* margin-left: 5px; */
+}
+
+/* style for search icon of search bar in navbar */
+
+.search-icon {
+  width: 55px;
+  display: flex;
+  justify-content: center; /* set horizontally center*/
+  align-items: center; /* set vertically center*/
+  font-size: 1.2rem;
+  background-color: #febd68;
+  color: #0f1111;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+/* apply hover effect in search bar on navbar */
+.nav-search:hover {
+  border: 2px solid orange;
+}
+
+/* style for box 4 */
+
+.nav-language {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3px;
+  /* text-align: center; */
+  /* justify-content: center; */
+}
+
+/* .language-flag {
+  background-image: url("amazon_logo.png");
+} */
+
+/* style of flag */
+
+.flag {
+  width: 20px;
+  height: 21px;
+  align-items: center;
+}
+
+.language-country {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* style for box 5 and box 6 */
+
+span {
+  font-size: 0.7rem;
+}
+
+.nav-second {
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+/* style for box 7 Cart */
+
+/* style for cart-icon */
+.nav-cart i {
+  /* this type of selector means class "nav-cart" k nader jitne bhi "i" elements hn un sab par ye style apply krdo */
+  font-size: 20px;
+}
+
+/* style for text "Cart" present in class "nav-cart" div */
+
+.nav-cart {
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+/* Panel Starts Now! */
+
+/* style for panel */
+.panel {
+  height: 40px;
+  background-color: #222f3d;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+/* 2nd div of panel - panel items in panel options */
+
+/* do this instead of below: panel options */
+.panel-items {
+  display: inline;
+  align-items: center;
+  margin-right: 15px; /* personal use */
+  /* margin-left: 15px; */ /* use in video */
+}
+
+/* at first I done this */
+
+/* .panel-options {
+  display: flex;
+  align-items: center;
+} */
+
+/* 2nd div of panel - panel options */
+
+.panel-options {
+  width: 70%;
+  font-size: 0.85rem;
+}
+
+/* 3rd div of panel - panel deals */
+
+.panel-deals {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+/* Hero Section Starts */
+
+.hero-section {
+  background-image: url("Images/hero\ section\ image\ 2.jpg");
+  background-image: url("Images/hero_image.jpg");
+  background-size: cover;
+  height: 310px;
+
+  display: flex;
+  align-items: flex-end; /* use to set items vertically from top to bottom */
+  justify-content: center;
+}
+
+.hero-msg {
+  background-color: white;
+  color: black;
+  height: 40px;
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 0.85rem; /* means 14px */
+
+  margin-bottom: 25px;
+}
+
+.hero-msg a {
+  color: #007185;
+  text-decoration-line: none;
+}
+
+/* Shopping Section Starts */
+
+/* style for 4 boxes, which is present in the main container "shop-section" */
+
+.box {
+  /* border: 2px solid black; */
+  height: 100px;
+  height: 400px;
+  width: 23%;
+  background-color: white;
+  padding: 20px 0px 15px;
+  margin-top: 15px;
+}
+
+/* style for main container of boxes which is "shop-section" */
+
+.shop-section {
+  display: flex;
+  flex-wrap: wrap; /* because 4 box will display in same line and 4 box will next line */
+  justify-content: space-evenly;
+  background-color: #e2e7e6;
+
+  padding-top: 52px; /* my own not in video */
+  padding-bottom: 65px; /* my own not in video */
+}
+
+.box-img {
+  height: 300px;
+  background-size: cover;
+  /* background-image: contain; */
+  /* background-repeat: no-repeat; */
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.box-content {
+  margin-left: 1rem;
+  margin-right: 1rem;
+}
+
+.box-content p {
+  color: #007185;
+}
+
+/* Footer Starts Now! */
+
+/* footer 1st panel "Back to top" */
+
+.foot-panel1 {
+  background-color: #37475a;
+  color: white;
+  height: 50px;
+
+  display: flex;
+  justify-content: center; /* vertically center*/
+  align-items: center; /* horizontally center */
+
+  font-size: 0.85rem;
+}
+
+/* Main footer */
+
+/* footer {
+  margin-top: 15px;
+
+} */
+
+.foot-panel2 {
+  background-color: #222f3d;
+  color: white;
+  height: 350px;
+
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.foot-panel2 a {
+  color: white;
+  text-decoration-line: none;
+
+  display: block;
+  font-size: 0.85rem;
+  margin-top: 12px;
+  color: #dddddd;
+}
+
+.foot-panel2 ul {
+  margin-top: 42px;
+}
+
+.foot-panel2 p {
+  font-weight: 700;
+}
+
+/* footer panel 3 */
+
+.foot-panel3 {
+  background-color: #222f3d;
+  color: white;
+  border-top: 0.1px solid #ddd;
+  height: 70px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo {
+  background-image: url("Images/amazon_logo.png");
+  background-size: cover;
+  height: 50px;
+  width: 100px;
+}
+
+/* footer panel 4 */
+
+.foot-panel4 {
+  background-color: #131a22;
+  height: 83px;
+  font-size: 0.7rem;
+
+  /* display: flex; */
+  text-align: center;
+  align-items: center;
+}
+
+.foot-panel4 a {
+  text-decoration-line: none;
+  color: #ddd;
+  margin-right: 10px;
+}
+
+.pages {
+  padding-top: 25px;
+}
+
+.copyright {
+  padding-top: 5px;
+  color: #ddd;
+}
+
+@media (min-width: 1280px) {
+  .hero-section {
+    height: 286px;
+  }
+}
+
+/* @media (min-width: 1400px) {
+  .hero-section {
+    height: 306px;
+  }
+} */
+
+@media (min-width: 1400px) {
+  .hero-section {
+    height: 325px;
+  }
+}
+
+@media (min-width: 1700px) {
+  .hero-section {
+    height: 375px;
+  }
+}
